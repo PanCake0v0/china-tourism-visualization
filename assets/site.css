@@ -1,0 +1,18 @@
+:root { color-scheme: dark; font-family: Inter, "Segoe UI", "Microsoft YaHei", sans-serif; background: #071321; color: #eaf3ff; }
+* { box-sizing: border-box; }
+body { margin: 0; min-height: 100vh; background: radial-gradient(circle at 75% 4%, #123a5a 0, transparent 38%), linear-gradient(145deg, #071321, #0b1c2b 62%, #10182b); }
+.shell { width: min(940px, calc(100% - 40px)); margin: 0 auto; padding: 82px 0 42px; }
+.eyebrow, .tag { color: #64d9d4; letter-spacing: .13em; font-size: 12px; font-weight: 700; }
+h1 { margin: 18px 0 4px; font-size: clamp(42px, 8vw, 72px); letter-spacing: .04em; }
+.lead { margin: 0; color: #9dc5e4; font-size: clamp(20px, 3vw, 28px); }
+.intro { max-width: 720px; margin: 24px 0 34px; color: #c0cede; line-height: 1.8; }
+.cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.card { min-height: 220px; display: flex; flex-direction: column; padding: 26px; border: 1px solid #264660; border-radius: 14px; background: linear-gradient(150deg, rgba(17, 47, 69, .88), rgba(11, 25, 41, .96)); color: inherit; text-decoration: none; transition: transform .18s ease, border-color .18s ease; }
+.card:hover { transform: translateY(-3px); border-color: #57c8d1; }
+.card h2 { margin: 20px 0 8px; font-size: 25px; }
+.card p { margin: 0; color: #b6c7d7; line-height: 1.7; }
+.action { margin-top: auto; padding-top: 20px; color: #70e1d7; font-weight: 700; }
+.note { margin-top: 24px; padding: 18px 20px; border-left: 3px solid #e8bd68; border-radius: 8px; background: rgba(57, 48, 30, .32); }
+.note p { margin: 7px 0 0; color: #d3ccbd; line-height: 1.65; }
+footer { margin-top: 30px; color: #8196a8; font-size: 13px; }
+@media (max-width: 640px) { .shell { padding-top: 52px; } .cards { grid-template-columns: 1fr; } }
