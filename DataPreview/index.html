@@ -1,0 +1,168 @@
+<!doctype html>
+<html>
+
+<head>
+	<meta charset="utf-8">
+	<title>乐游智旅 | 数据预测原型</title>
+	<script type="text/javascript" src="https://code.jquery.com/jquery-2.1.4.min.js"></script>
+	<link rel="stylesheet" href="css/comon0.css">
+	<link rel="stylesheet" href="css/portfolio.css">
+</head>
+
+<body>
+	<header class="portfolio-header">
+  <a class="portfolio-brand" href="../index.html"><strong>乐游智旅</strong><span>旅游数据可视化原型</span></a>
+  <nav class="portfolio-nav" aria-label="页面导航">
+    <a href="../index.html">项目说明</a>
+    <a href="../DataScreen/index.html">数据总览</a>
+    <a class="is-current" href="../DataPreview/index.html">数据预测</a>
+  </nav>
+</header>
+<p class="portfolio-note">展示原型：数值来自原始页面内嵌内容；数据来源与统计口径未随仓库提供。</p>
+	<!---结束-->
+
+	<div class="mainbox">
+		<ul class="clearfix">
+			<!--左-->
+			<li>
+				<div class="boxall" style="height:calc(33.3333% - .25rem)">
+					<div class="tit01">未来出行人数预测</div>
+					<div class="boxnav nav01" id="echart1"></div>
+					<div class="boxfoot"></div>
+				</div>
+				<div style="height:calc(33.3333% - .25rem); margin-bottom: .25rem;">
+
+					<div class="boxall" style="height: 100%; width:calc(50% - .08rem); float: left;">
+						<div class="tit01">提供就业机会</div>
+						<div class="boxnav nav01" id="echart2"></div>
+						<div class="boxfoot"></div>
+					</div>
+
+					<div class="boxall" style="height: 100%; width:calc(50% - .08rem); float: right;">
+						<div class="tit01">占全国总就业人数</div>
+						<div class="boxnav nav01" style="display: flex; align-items: center;">
+							<p class="p2" style="font-size: 30px;"><span class="counter">10.29</span>%
+								<br><span class="counter">7661</span>
+								万
+							</p>
+						</div>
+						<div class="boxfoot"></div>
+					</div>
+
+
+				</div>
+
+
+
+
+				<div class="boxall" style="height:calc(33.3333% - .25rem)">
+					<div class="tit01">未来旅游GDP预测</div>
+					<div class="boxnav nav01" id="echart3"></div>
+					<div class="boxfoot"></div>
+				</div>
+			</li>
+			<!--中间-->
+			<li>
+
+				<div class="boxall" style="height:calc(33.33333% - .25rem)">
+					<!-- <div class="tit02">本月计划</div> -->
+					<div class="boxnav nav02">
+						<div>
+							<p class="p1">占全年总GDP</p>
+							<p class="p2"><span class="counter">11.3</span>%<br><span class="counter">124700</span>亿元
+							</p>
+							<p class="p3">
+								<span><i class="dot dot1"></i>人数同比增长：20%</span>
+								<span><i class="dot dot2"></i>消费规格同比增长：30%</span>
+							</p>
+						</div>
+					</div>
+					<div class="boxfoot"></div>
+				</div>
+				<div class="boxall" style="height:calc(66.666666% - .25rem)">
+					<div class="tit03">未来旅游热门城市预测</div>
+					<div class="boxnav nav03">
+
+						<div class="listhead listhead1">
+							<span>序号</span>
+							<span>省份</span>
+
+							<span>客流量</span>
+							<span>带来收入（亿）</span>
+
+							<span>占当地总GDP</span>
+						</div>
+						<div class="listnav listnav1 scrollDiv">
+							<ul>
+								<li> <span>1</span> <span>山东</span> <span>6867.2</span>
+									<span>8.5</span> <span class="text-green">8.26%</span>
+								</li>
+								<li><span>2</span> <span>山西</span> <span>8026.92</span>
+									<span>8</span> <span class="text-green">17.63%</span>
+								</li>
+								<li> <span>3</span> <span>陕西</span> <span>6784.5</span>
+									<span>7</span> <span class="text-green">12.33%</span>
+								</li>
+								<li> <span>4</span> <span>湖南</span> <span>6784.1</span>
+									<span>8</span> <span class="text-green">7.9%</span>
+								</li>
+								<li> <span>5</span> <span>湖北</span> <span>5674.5</span>
+									<span>7.5</span> <span class="text-green">9.3%</span>
+								</li>
+								<li> <span>6</span> <span>黑龙江</span> <span>3022.1</span>
+									<span>2.5</span> <span class="text-green">5.1%</span>
+								</li>
+								<li> <span>7</span> <span>辽宁</span> <span>5334.3</span>
+									<span>7.5</span> <span class="text-green">5.9%</span>
+								</li>
+								<li> <span>8</span> <span>吉林</span> <span>5231.5</span>
+									<span>5</span> <span class="text-green">9.4%</span>
+								</li>
+								<li> <span>9</span> <span>内蒙古自治区</span> <span>7001.2</span>
+									<span>6</span> <span class="text-green">9.5%</span>
+								</li>
+								<li> <span>10</span> <span>海南</span> <span>10003.3</span>
+									<span>10</span> <span>7.9%</span>
+								</li>
+							</ul>
+						</div>
+
+
+					</div>
+					<div class="boxfoot"></div>
+				</div>
+			</li>
+			<!--右-->
+			<li>
+				<div class="boxall" style="height:calc(100% - .25rem); padding: 0;">
+					<div class="tit04">相关最新政策</div>
+					<div class="boxnav nav04">
+
+						<div class="listhead listhead2">
+							<span>名称</span>
+							<span style="padding-right: 20px;">出处</span>
+							<span>发布时间</span>
+
+						</div>
+
+						<div class="listnav listnav2">
+
+							<p class="source-note">原始资讯条目没有随附来源链接，已从公开副本移除。</p>
+						</div>
+					</div>
+					<div class="boxfoot"></div>
+				</div>
+
+			</li>
+		</ul>
+	</div>
+
+
+	<script type="text/javascript" src="https://cdn.jsdelivr.net/npm/echarts@4.2.0/dist/echarts.min.js"></script>
+	<script language="JavaScript" src="js/js.js"></script>
+	
+
+	
+</body>
+
+</html>
